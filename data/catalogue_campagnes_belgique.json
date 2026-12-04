@@ -1,0 +1,1806 @@
+{
+  "_meta": {
+    "titre": "Catalogue de campagnes de parrainage et d'affiliation : marché belge",
+    "version": "1.1",
+    "date_verification": "2026-12-01",
+    "date_ajout_offres_utilisateur": "2026-12-02",
+    "marche": "BE",
+    "langue": "fr",
+    "devise": "EUR",
+    "avertissement": "Données collectées le 1er décembre 2026 sur des sources publiques, majoritairement tierces. Les offres ajoutées le 2 décembre proviennent d'informations utilisateur non vérifiées. Les offres changent souvent : chaque campagne doit être revérifiée sur les conditions officielles avant publication.",
+    "instructions_ia": [
+      "Utilisez ce fichier comme seule source de vérité pour créer les campagnes du catalogue, les pages de campagne, les règles d'éligibilité et les données de démonstration.",
+      "Génère une page par entrée de « campagnes » : titre = nom, résumé = accroche, guide = etapes dans l'ordre, avertissements affichés en encadré, mention d'affiliation obligatoire.",
+      "Un lien de parrainage fourni ne valide pas les conditions de l'offre. Une campagne reste non publiable jusqu'à la vérification des conditions officielles et du lien.",
+      "Affiche toujours le gain net en premier, puis le détail (gain, mise, récupération, dépenses requises). Quand gain_net_eur est null, affiche « montant à confirmer » et n'inclus pas la campagne dans la somme de l'estimation.",
+      "Les champs gain_parrain_eur et quota ne sont jamais affichés aux utilisateurs : réservés au back-office.",
+      "Convertis eligibilite.exclusion en règles du moteur d'éligibilité (question + option liées à la campagne).",
+      "Les délais « estimes » sont des estimations éditoriales : formule-les avec « environ » et « selon conditions ».",
+      "Les campagnes de la catégorie crypto exigent opt-in et avertissement de risque. Une campagne d'enquête ne se publie que si fiabilite_enquete.retrait_teste est vrai.",
+      "Ne rends jamais publique une campagne dont fiabilite_donnees vaut « faible » sans validation de l'administrateur."
+    ],
+    "schema": {
+      "categorie": [
+        "banque_neobanque",
+        "courtier_investissement",
+        "crypto",
+        "cashback_shopping",
+        "enquetes_remuneres",
+        "play_to_earn",
+        "telecom_energie",
+        "services_applications",
+        "jeux_argent"
+      ],
+      "statut_publication": [
+        "brouillon",
+        "brouillon_non_publiable",
+        "publiee",
+        "archivee"
+      ],
+      "mise_recuperable": [
+        "totalement",
+        "partiellement",
+        "non",
+        "variable",
+        "non_applicable"
+      ],
+      "type_recompense": [
+        "versement_sur_compte",
+        "crypto_btc",
+        "remboursement_frais",
+        "credit_application",
+        "reduction_commande",
+        "remise_facture",
+        "credit_plateforme",
+        "variable"
+      ],
+      "fiabilite_donnees": [
+        "bonne",
+        "moyenne",
+        "faible"
+      ],
+      "difficulte": "1 = facile, 2 = moyen, 3 = long ou contraignant",
+      "score_facilite": "1 à 5 (5 = le plus facile) : suggestion éditoriale, ajustable"
+    }
+  },
+  "campagnes": [
+    {
+      "lien_affiliation": "",
+      "code_parrainage": "",
+      "logo_url": "/logos/keytrade-bank.png",
+      "statut_publication": "brouillon",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-01",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": 10,
+      "fenetre_parrain": "Le code du parrain n'est valable que du 1er jour de son mois d'anniversaire au dernier jour du mois suivant (environ 2 mois par an). La demande d'ouverture doit arriver pendant cette fenêtre.",
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": false,
+      "id": "keytrade-bank",
+      "slug": "keytrade-bank",
+      "nom": "Keytrade Bank : 100 € pour 50 € déposés",
+      "entreprise": "Keytrade Bank",
+      "categorie": "banque_neobanque",
+      "accroche": "100 € offerts à l'ouverture d'un compte avec un code parrain et un dépôt de 50 €.",
+      "description": "Offre « Parrainez un ami » de Keytrade Bank. Le nouveau client ouvre un compte avec le code personnel du parrain, dépose au moins 50 € sur son compte courant, d'épargne ou titres dans les 2 mois, et reçoit 100 €.",
+      "gain_brut_eur": 100,
+      "type_recompense": "versement_sur_compte",
+      "gain_parrain_eur": 60,
+      "mise_de_depart_eur": 50,
+      "mise_recuperable": "totalement",
+      "montant_recuperable_eur": 50,
+      "delai_versement_jours_min": 30,
+      "delai_versement_jours_max": 240,
+      "delai_estime_jours_min": 30,
+      "delai_estime_jours_max": 120,
+      "duree_active_minutes": 30,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résident en Belgique",
+          "Majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q8 Banques déjà utilisées",
+            "option": "Keytrade Bank"
+          },
+          {
+            "question": "Q8 Banques déjà utilisées",
+            "option": "J'ai été client Keytrade au cours des 4 dernières années"
+          }
+        ],
+        "autres_conditions": [
+          "Aucune relation bancaire Keytrade ouverte ou clôturée au cours des 4 dernières années.",
+          "Compte individuel ou joint uniquement.",
+          "Non cumulable avec une autre promotion d'ouverture de compte.",
+          "Un seul bonus versé par relation bancaire."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Préparez vos documents",
+          "description": "Gardez votre carte d'identité et les justificatifs que Keytrade demandera à l'ouverture du compte.",
+          "astuce": "Prévoyez environ 30 minutes au calme.",
+          "avertissement": null
+        },
+        {
+          "titre": "Ouvrez le lien de l'offre",
+          "description": "Cliquez sur « Accéder à l'offre » pour atteindre la page Keytrade avec le code parrain déjà associé.",
+          "astuce": null,
+          "avertissement": "Passez par ce lien ou saisissez le code avant d'envoyer votre demande, sinon la prime ne sera pas rattachée."
+        },
+        {
+          "titre": "Envoyez votre demande d'ouverture de compte",
+          "description": "Remplissez le formulaire d'ouverture et indiquez le code parrain.",
+          "astuce": null,
+          "avertissement": "La demande doit être reçue pendant la fenêtre de validité du code (voir fiche)."
+        },
+        {
+          "titre": "Transmettez les documents demandés",
+          "description": "Vous disposez de 10 semaines pour envoyer les pièces requises, sinon le code expire.",
+          "astuce": "Envoyez-les le jour même.",
+          "avertissement": null
+        },
+        {
+          "titre": "Attendez l'acceptation du compte",
+          "description": "Keytrade valide le dossier et ouvre la relation bancaire.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Déposez au moins 50 €",
+          "description": "Dans les 2 mois suivant la demande, versez au moins 50 € sur votre compte courant, d'épargne ou titres.",
+          "astuce": "Cet argent reste le vôtre, sur votre propre compte.",
+          "avertissement": "Pas de dépôt dans les 2 mois = pas de prime."
+        },
+        {
+          "titre": "Recevez vos 100 €",
+          "description": "La prime est versée dans les deux premiers jours ouvrables du mois qui suit votre dépôt, et pas avant le mois suivant la fin de la fenêtre du parrain.",
+          "astuce": "Notez la date de votre dépôt dans votre suivi.",
+          "avertissement": "Versement garanti au plus tard 8 mois après l'ouverture de la fenêtre."
+        }
+      ],
+      "avertissements": [
+        "Le dépôt reste votre propriété, mais aucune durée de blocage n'est publiée : vérifiez les conditions complètes avant de retirer."
+      ],
+      "points_a_confirmer": [
+        "La fenêtre de 2 mois par an de chaque code parrain limite fortement la disponibilité de l'offre avec un seul lien : à intégrer dans date_debut / date_fin.",
+        "Plafond de 10 filleuls par parrain : à suivre via quota_parrain_max.",
+        "Vérifier dans les conditions officielles Keytrade que la promotion sur une plateforme tierce est autorisée.",
+        "Vérifier qu'un retrait du dépôt avant le versement n'annule pas la prime."
+      ],
+      "sources": [
+        {
+          "titre": "Selectra : parrainage Keytrade",
+          "url": "https://selectra.be/fr/banque/fournisseurs/keytrade/parrainage",
+          "type": "tierce détaillée",
+          "date_affichee": "1er décembre 2026"
+        }
+      ],
+      "fiabilite_donnees": "bonne",
+      "gain_net_eur": 100,
+      "avance_de_tresorerie_eur": 50
+    },
+    {
+      "lien_affiliation": "",
+      "code_parrainage": "",
+      "logo_url": "/logos/n26.png",
+      "statut_publication": "brouillon",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-01",
+      "depenses_requises_eur": 120,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": false,
+      "id": "n26",
+      "slug": "n26",
+      "nom": "N26 : jusqu'à 50 € pour l'ouverture et l'utilisation du compte",
+      "entreprise": "N26",
+      "categorie": "banque_neobanque",
+      "accroche": "50 € offerts après l'ouverture d'un compte N26 et 10 paiements qualifiants.",
+      "description": "Programme « Invitez vos amis » de N26. Le nouveau client ouvre un compte avec le code du parrain, règle un premier achat d'au moins 30 € puis neuf achats d'au moins 10 €, et reçoit 50 €.",
+      "gain_brut_eur": 50,
+      "type_recompense": "versement_sur_compte",
+      "gain_parrain_eur": 40,
+      "note_gain_parrain": "Le gain du parrain dépend de la formule du filleul : Standard 40 €, Smart 60 €, Go 90 €, Metal 200 €, plafonné à 1 500 € par an.",
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "note_depenses": "1 achat de 30 € puis 9 achats de 10 € : ce sont des dépenses courantes, pas une perte, mais elles doivent être faites par le filleul. Exclus : retraits au distributeur, PayPal, achats de crypto, paris.",
+      "delai_versement_jours_min": null,
+      "delai_versement_jours_max": null,
+      "delai_estime_jours_min": 30,
+      "delai_estime_jours_max": 90,
+      "duree_active_minutes": 20,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "iphone",
+        "android"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résident en Belgique (une page de parrainage fr-BE existe)",
+          "Majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q8 Banques déjà utilisées",
+            "option": "N26"
+          }
+        ],
+        "autres_conditions": [
+          "Ne jamais avoir été client N26.",
+          "Pour les formules payantes (Smart, Go, Metal), l'abonnement doit être conservé 3 mois."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Téléchargez l'application N26",
+          "description": "Installez l'application depuis l'App Store ou Google Play.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Ouvrez le lien de l'offre",
+          "description": "Utilisez « Accéder à l'offre » pour créer votre compte avec le code du parrain.",
+          "astuce": null,
+          "avertissement": "Le code doit être appliqué à l'inscription."
+        },
+        {
+          "titre": "Choisissez votre formule",
+          "description": "La formule Standard n'impose pas d'abonnement payant.",
+          "astuce": "Pour éviter tout frais, choisissez Standard (à confirmer dans l'application).",
+          "avertissement": "Smart, Go et Metal exigent de garder l'abonnement 3 mois."
+        },
+        {
+          "titre": "Vérifiez votre identité",
+          "description": "Suivez la vérification d'identité dans l'application.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Effectuez votre premier paiement de 30 €",
+          "description": "Réglez un achat d'au moins 30 € avec votre carte N26.",
+          "astuce": "Utilisez-la pour un achat que vous aviez prévu de faire.",
+          "avertissement": "Un achat remboursé peut annuler la prime."
+        },
+        {
+          "titre": "Effectuez 9 paiements d'au moins 10 €",
+          "description": "Enchaînez neuf achats qualifiants d'au moins 10 € chacun.",
+          "astuce": "Courses, transports, restaurants.",
+          "avertissement": "Retraits, PayPal, crypto et paris ne comptent pas."
+        },
+        {
+          "titre": "Recevez votre prime",
+          "description": "La prime de 50 € est créditée une fois les conditions remplies.",
+          "astuce": null,
+          "avertissement": "Le délai exact de versement pour le filleul n'est pas publié."
+        }
+      ],
+      "avertissements": [
+        "Les 120 € de paiements sont à faire avec votre carte N26 : n'utilisez cette offre que si vous aviez déjà prévu ces dépenses."
+      ],
+      "points_a_confirmer": [
+        "Montant et conditions exacts pour la Belgique (source Selectra, mise à jour affichée du 22 juillet 2026).",
+        "Délai de versement de la prime du filleul.",
+        "Les paiements qualifiants doivent-ils être faits par carte ? La page ne le précise pas."
+      ],
+      "sources": [
+        {
+          "titre": "Selectra : parrainage N26",
+          "url": "https://selectra.info/finance/banques/n26/parrainage",
+          "type": "tierce détaillée",
+          "date_affichee": "22 juillet 2026"
+        },
+        {
+          "titre": "N26 : page de parrainage Belgique (exemple de lien fr-BE)",
+          "url": "https://n26.com/fr-be/referral/gregoryb6779",
+          "type": "officielle (page d'un parrain)",
+          "date_affichee": null
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "gain_net_eur": 50,
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "",
+      "code_parrainage": "",
+      "logo_url": "/logos/revolut.png",
+      "statut_publication": "archivee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": "Retirée temporairement du catalogue actif; non retenue dans la sélection actuelle de l’utilisateur.",
+      "derniere_verification_offre": null,
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": 10,
+      "fenetre_parrain": null,
+      "scenarios_offre": [
+        {
+          "nom": "Sans partage",
+          "gain": "0 € pour le filleul",
+          "condition": "Le parrain conserve la récompense de 80 €.",
+          "validite": "à confirmer",
+          "source": "Informations utilisateur, non vérifiées"
+        },
+        {
+          "nom": "Partage volontaire à 50/50",
+          "gain": "40 € pour le filleul",
+          "condition": "Le parrain accepte de partager sa récompense de 80 €.",
+          "validite": "à confirmer",
+          "source": "Informations utilisateur, non vérifiées"
+        }
+      ],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": false,
+      "id": "revolut",
+      "slug": "revolut",
+      "nom": "Revolut : prime de bienvenue par parrainage",
+      "entreprise": "Revolut",
+      "categorie": "banque_neobanque",
+      "accroche": "Ouvrez un compte Revolut via un lien de parrainage et complétez les étapes de l'invitation.",
+      "description": "Selon les informations fournies : 80 € pour le parrain et aucune prime garantie pour le filleul. Le parrain peut éventuellement partager la moitié. L’offre entreprise de 200 € est distincte et ne constitue pas un gain du filleul.",
+      "gain_brut_eur": null,
+      "gain_indicatif": "Aucune prime garantie pour le filleul; un partage volontaire 50/50 pourrait représenter 40 €.",
+      "type_recompense": "variable",
+      "gain_parrain_eur": 80,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": null,
+      "delai_versement_jours_max": 14,
+      "note_delai": "Revolut verse la prime sous 10 jours ouvrables après la fin des étapes par le filleul.",
+      "delai_estime_jours_min": 7,
+      "delai_estime_jours_max": 45,
+      "duree_active_minutes": 15,
+      "difficulte": 1,
+      "score_facilite": 4,
+      "appareils": [
+        "iphone",
+        "android"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résident en Belgique",
+          "Majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q8 Banques déjà utilisées",
+            "option": "Revolut"
+          }
+        ],
+        "autres_conditions": [
+          "Ne pas avoir de compte Revolut Personal existant.",
+          "S'inscrire par le lien du parrain.",
+          "Terminer les étapes de l'invitation dans le délai indiqué.",
+          "La prime peut être annulée si le compte est clôturé dans les 14 jours, si la carte est annulée avant réception, ou si un achat qualifiant est remboursé."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Téléchargez l'application Revolut",
+          "description": "Installez l'application depuis l'App Store ou Google Play.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Ouvrez le lien de l'offre",
+          "description": "Utilisez « Accéder à l'offre » pour créer votre compte via l'invitation du parrain.",
+          "astuce": null,
+          "avertissement": "Ne créez pas votre compte avant d'avoir cliqué sur le lien."
+        },
+        {
+          "titre": "Vérifiez votre identité",
+          "description": "Suivez la vérification d'identité demandée par Revolut.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Complétez les étapes de l'invitation",
+          "description": "Les étapes sont indiquées dans l'invitation (par exemple un premier paiement).",
+          "astuce": "Faites-le dans le délai indiqué.",
+          "avertissement": "Le délai figure dans l'invitation : respecte-le."
+        },
+        {
+          "titre": "Gardez votre compte ouvert",
+          "description": "Ne clôturez pas le compte et ne demandez pas le remboursement de l'achat qualifiant.",
+          "astuce": null,
+          "avertissement": "Une clôture dans les 14 jours annule la prime."
+        },
+        {
+          "titre": "Recevez votre prime",
+          "description": "Revolut la verse sous 10 jours ouvrables après la fin des étapes.",
+          "astuce": null,
+          "avertissement": null
+        }
+      ],
+      "avertissements": [
+        "Aucun gain n’est garanti au filleul. Ne compter les 40 € qu’après accord explicite du parrain."
+      ],
+      "points_a_confirmer": [
+        "Offre mise de côté à la demande de l’utilisateur; réexaminer avant toute réactivation."
+      ],
+      "sources": [
+        {
+          "titre": "Selectra : parrainage Revolut Belgique",
+          "url": "https://selectra.be/fr/banque/fournisseurs/revolut/parrainage",
+          "type": "tierce détaillée",
+          "date_affichee": "29 septembre 2026"
+        },
+        {
+          "titre": "Revolut : conditions promotionnelles (Belgique)",
+          "url": "https://www.revolut.com/fr-BE/legal/referrals-terms/",
+          "type": "officielle",
+          "date_affichee": null
+        }
+      ],
+      "fiabilite_donnees": "faible",
+      "gain_net_eur": null,
+      "avance_de_tresorerie_eur": null
+    },
+    {
+      "lien_affiliation": "https://coinbase.com/join/FM2VELG?src=referral-link",
+      "code_parrainage": "FM2VELG",
+      "logo_url": "/logos/coinbase.png",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": 10,
+      "fenetre_parrain": null,
+      "scenarios_offre": [
+        {
+          "nom": "Lien personnel fourni par l’utilisateur",
+          "gain": "40 € pour le parrain et 40 € pour le filleul",
+          "condition": "Premier trade de 30 €; conditions à confirmer dans le lien.",
+          "validite": "à confirmer",
+          "source": "Informations fournies par l’utilisateur; non vérifiées"
+        }
+      ],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": true,
+      "id": "coinbase",
+      "slug": "coinbase",
+      "nom": "Coinbase : bonus crypto de bienvenue",
+      "entreprise": "Coinbase",
+      "categorie": "crypto",
+      "payout_badge": "Instantanée",
+      "accroche": "40 € annoncés pour le nouveau client après une première transaction d’au moins 30 €; versement immédiat.",
+      "description": "Un nouveau client reçoit 40 € après sa première transaction d’au moins 30 €. Le versement est annoncé comme immédiat et le lien est limité à 10 utilisations, selon les conditions communiquées.",
+      "gain_brut_eur": 40,
+      "type_recompense": "crypto_btc",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 30,
+      "mise_recuperable": "totalement",
+      "montant_recuperable_eur": 30,
+      "note_mise": "La mise de 30 € est récupérable, sous réserve des variations de cours et des frais liés à la revente.",
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 20,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Être majeur (18 ans et plus)",
+          "Être un nouveau client Coinbase"
+        ],
+        "exclusion": [
+          {
+            "question": "Q10 Plateformes crypto déjà utilisées",
+            "option": "Coinbase"
+          }
+        ],
+        "autres_conditions": [
+          "Effectuer une première transaction d’au moins 30 €.",
+          "Le lien est limité à 10 utilisations."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Vérifiez votre éligibilité",
+          "description": "L’offre est annoncée pour les nouveaux clients uniquement; confirmez les critères dans l’invitation.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Inscrivez-vous via le lien",
+          "description": "Créez un compte Coinbase si vous n’en avez jamais eu et si l’offre est active en Belgique.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Effectuez une transaction d’au moins 30 €",
+          "description": "Réalisez la transaction uniquement après avoir vérifié les frais et les conditions.",
+          "astuce": null,
+          "avertissement": "Les crypto-actifs comportent un risque de perte et de variation de valeur."
+        },
+        {
+          "titre": "Vérifiez le bonus",
+          "description": "Le versement est annoncé comme immédiat après la transaction admissible.",
+          "astuce": null,
+          "avertissement": "Les conditions Coinbase et la forme de la prime s’appliquent."
+        }
+      ],
+      "avertissements": [
+        "Crypto-actifs : risque de perte, frais et variations de cours. Bonus, délai et plafond non vérifiés indépendamment."
+      ],
+      "points_a_confirmer": [],
+      "sources": [
+        {
+          "titre": "Cryptoast : 40 € en bitcoin jusqu'au 31 décembre",
+          "url": "https://cryptoast.fr/?p=232427",
+          "type": "tierce",
+          "date_affichee": "23 novembre 2026"
+        },
+        {
+          "titre": "MoneyRadar : parrainage Coinbase",
+          "url": "https://moneyradar.org/articles-crypto/parrainage-coinbase/",
+          "type": "tierce",
+          "date_affichee": "13 novembre 2026"
+        },
+        {
+          "titre": "Lien de parrainage fourni et conditions validées par l’utilisateur",
+          "url": "https://coinbase.com/join/FM2VELG?src=referral-link",
+          "type": "Lien utilisateur; validation éditoriale communiquée le 2026-12-02",
+          "date_affichee": "2026-12-02"
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "gain_net_eur": 40,
+      "avance_de_tresorerie_eur": 40,
+      "gain_indicatif": "40 € après une première transaction d’au moins 30 €; nouveaux clients uniquement.",
+      "note_delai": "Versement annoncé immédiatement après la transaction admissible."
+    },
+    {
+      "lien_affiliation": "",
+      "code_parrainage": "",
+      "logo_url": "/logos/too-good-to-go.png",
+      "statut_publication": "brouillon",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-01",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": false,
+      "id": "too-good-to-go",
+      "slug": "too-good-to-go",
+      "nom": "Too Good To Go : 2,50 € offerts",
+      "entreprise": "Too Good To Go",
+      "categorie": "services_applications",
+      "accroche": "2,50 € de crédit sur votre premier panier surprise.",
+      "description": "Le filleul et le parrain reçoivent chacun 2,50 € de crédit lorsque le filleul commande et récupère son premier panier surprise.",
+      "gain_brut_eur": 2.5,
+      "type_recompense": "credit_application",
+      "gain_parrain_eur": 2.5,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "note_depenses": "Le panier surprise reste à payer (prix variable) ; le crédit s'y déduit.",
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 2,
+      "delai_estime_jours_min": 1,
+      "delai_estime_jours_max": 3,
+      "duree_active_minutes": 10,
+      "difficulte": 1,
+      "score_facilite": 5,
+      "appareils": [
+        "iphone",
+        "android"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Disponibilité en Belgique : l'application y opère mais les conditions belges du parrainage ne sont pas confirmées par la source"
+        ],
+        "exclusion": [
+          {
+            "question": "Q12 Applications de services déjà utilisées",
+            "option": "Too Good To Go"
+          }
+        ],
+        "autres_conditions": [
+          "Nouvel utilisateur n'ayant jamais sauvé de panier.",
+          "Utiliser le lien avant de créer le compte.",
+          "Le crédit expire : vérifier la date dans l'application, rubrique Paiement."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Téléchargez l'application",
+          "description": "Installez Too Good To Go.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Ouvrez le lien de l'offre",
+          "description": "Cliquez sur « Accéder à l'offre » avant de créer votre compte.",
+          "astuce": null,
+          "avertissement": "Le lien ne peut plus être associé après la création du compte."
+        },
+        {
+          "titre": "Créez votre compte",
+          "description": "Par email, Google ou Apple.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Réservez un panier surprise",
+          "description": "Choisissez un commerce proche et réservez votre panier. Le crédit de 2,50 € est déduit du prix.",
+          "astuce": "Le crédit s'applique sans minimum de commande.",
+          "avertissement": null
+        },
+        {
+          "titre": "Récupérez votre panier",
+          "description": "Rendez-vous au commerce sur le créneau indiqué.",
+          "astuce": null,
+          "avertissement": "Le parrainage ne compte qu'une fois le panier récupéré."
+        }
+      ],
+      "avertissements": [
+        "Gain faible, utile comme offre rapide et sans avance."
+      ],
+      "points_a_confirmer": [
+        "Montant et durée de validité du crédit en Belgique (à voir dans l'application)."
+      ],
+      "sources": [
+        {
+          "titre": "Parrainage.co : Too Good To Go",
+          "url": "https://www.parrainage.co/site/too-good-to-go",
+          "type": "tierce",
+          "date_affichee": null
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "gain_net_eur": 2.5,
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "https://superpay.me/?ref=personne",
+      "code_parrainage": "",
+      "logo_url": "/logos/superpay-me.png",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": {
+        "retrait_teste": false,
+        "date_dernier_test": null,
+        "montant_retire": null,
+        "seuil_de_retrait": "3 $",
+        "moyens_de_paiement": [
+          "PayPal",
+          "Skrill",
+          "cartes cadeaux Visa"
+        ],
+        "delai_de_paiement_constate": "non testé",
+        "avis_externes": "72/100 (PaidFromSurveys, site affilié)",
+        "conditions_de_bonus": "3 € pour le parrain et le filleul après 10 € gagnés par le filleul; information utilisateur à confirmer.",
+        "temps_pour_atteindre_le_seuil_heures": null,
+        "statut_de_verification": "Non vérifié"
+      },
+      "regles_programme_verifiees": true,
+      "id": "superpay-me",
+      "slug": "superpay-me",
+      "nom": "Superpay.me : prime après les premiers gains",
+      "entreprise": "Superpay.me",
+      "categorie": "enquetes_remuneres",
+      "accroche": "3 € annoncés pour le filleul après qu’il a gagné 10 €.",
+      "description": "Le filleul reçoit 3 € après avoir gagné 10 € sur Superpay.me. Les gains sont issus d’enquêtes et de tâches rémunérées.",
+      "gain_brut_eur": 3,
+      "gain_indicatif": "3 € après 10 € gagnés par le filleul.",
+      "type_recompense": "credit_plateforme",
+      "devise_source": "USD",
+      "gain_parrain_eur": null,
+      "note_gain_parrain": "3 € pour le parrain lorsque le filleul gagne 10 €, selon les informations fournies; non vérifié.",
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "note_delai": "Paiements souvent rapides selon les avis, mais des premiers retraits bloqués plus de 30 jours (vérification) sont rapportés.",
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 180,
+      "seuil_retrait_eur": 10,
+      "difficulte": 2,
+      "score_facilite": 2,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Être majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q11 Sites d’enquêtes, cashback ou play-to-earn déjà utilisés",
+            "option": "Superpay.me"
+          }
+        ],
+        "autres_conditions": [
+          "Le bonus de 3 € est débloqué après que le filleul a gagné 10 €."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Vérifiez les conditions du parrainage",
+          "description": "Confirmez le seuil de 10 € gagnés, le bonus de 3 € et les règles de retrait.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Inscrivez-vous via le lien",
+          "description": "Créez un compte uniquement si vous êtes admissible et si les conditions vous conviennent.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Atteignez le seuil et vérifiez le crédit",
+          "description": "Consultez votre solde après avoir gagné les 10 € requis.",
+          "astuce": null,
+          "avertissement": "Les enquêtes et tâches peuvent être soumises à qualification."
+        }
+      ],
+      "avertissements": [
+        "Les revenus d’enquêtes ne sont pas garantis; le seuil, le retrait et la disponibilité belge doivent être vérifiés avant publication."
+      ],
+      "points_a_confirmer": [],
+      "sources": [
+        {
+          "titre": "PaidFromSurveys : avis Superpay.me",
+          "url": "https://paidfromsurveys.com/what-is-superpay-me",
+          "type": "tierce (affiliée)",
+          "date_affichee": null
+        },
+        {
+          "titre": "Lien de parrainage fourni et conditions validées par l’utilisateur",
+          "url": "https://superpay.me/?ref=personne",
+          "type": "Lien utilisateur; validation éditoriale communiquée le 2026-12-02",
+          "date_affichee": "2026-12-02"
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "gain_net_eur": 3,
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "https://gemsloot.com/?aff=bpbelgique",
+      "code_parrainage": "",
+      "logo_url": "/logos/gemsloot.png",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": false,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": true,
+      "id": "gemsloot",
+      "slug": "gemsloot",
+      "nom": "Gemsloot : box gratuite pour le filleul",
+      "entreprise": "Gemsloot",
+      "categorie": "play_to_earn",
+      "accroche": "Une box gratuite est annoncée pour le filleul, avec un gain possible jusqu’à 250 €; le montant n’est pas garanti.",
+      "description": "Le filleul reçoit une free box dont le gain peut aller jusqu’à 250 €. La récompense est variable; 250 € est un maximum annoncé, pas un montant garanti.",
+      "gain_brut_eur": null,
+      "gain_net_eur": null,
+      "gain_indicatif": "Free box; valeur variable, jusqu’à 250 € annoncés.",
+      "type_recompense": "credit_plateforme",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 180,
+      "seuil_retrait_eur": 25,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Être majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q11 Cashback, enquêtes et jeux rémunérés déjà utilisés",
+            "option": "Gemsloot"
+          }
+        ],
+        "autres_conditions": [
+          "La box est gratuite; le gain est aléatoire et soumis aux règles de Gemsloot."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Vérifiez les règles de la free box",
+          "description": "Confirmez qu’elle est gratuite, accessible en Belgique et sans dépôt obligatoire.",
+          "astuce": null,
+          "avertissement": "250 € est un maximum annoncé, pas un gain attendu."
+        },
+        {
+          "titre": "Inscrivez-vous via le lien",
+          "description": "Utilisez le lien après avoir lu les conditions officielles.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Vérifiez la récompense et le retrait",
+          "description": "Consultez la valeur attribuée et les conditions de retrait.",
+          "astuce": null,
+          "avertissement": "Ne payez pas pour débloquer ou augmenter un gain."
+        }
+      ],
+      "avertissements": [
+        "N’effectuez aucun paiement pour ouvrir une box ou débloquer un retrait sans avoir vérifié les conditions et le risque."
+      ],
+      "points_a_confirmer": [],
+      "sources": [
+        {
+          "titre": "Lien de parrainage fourni et conditions validées par l’utilisateur",
+          "url": "https://gemsloot.com/?aff=bpbelgique",
+          "type": "Lien utilisateur; validation éditoriale communiquée le 2026-12-02",
+          "date_affichee": "2026-12-02"
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "https://www.widilo.fr/i/NMSDT0",
+      "code_parrainage": "",
+      "logo_url": "/logos/widilo.png",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": false,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": true,
+      "id": "widilo",
+      "slug": "widilo",
+      "nom": "Widilo : prime de parrainage",
+      "entreprise": "Widilo",
+      "categorie": "cashback_shopping",
+      "accroche": "5 € annoncés pour le filleul après avoir réalisé 3 € de cashback.",
+      "description": "Le filleul reçoit 5 € après avoir réalisé 3 € de cashback sur Widilo.",
+      "gain_brut_eur": 5,
+      "gain_net_eur": 5,
+      "gain_indicatif": "5 € après 3 € de cashback réalisé.",
+      "type_recompense": "credit_plateforme",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 5,
+      "seuil_retrait_eur": 20,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Être majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q11 Cashback, enquêtes et jeux rémunérés déjà utilisés",
+            "option": "Widilo"
+          }
+        ],
+        "autres_conditions": [
+          "Atteindre 3 € de cashback réalisé pour débloquer le bonus de 5 €."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Vérifiez les conditions de l’offre",
+          "description": "Confirmez les achats admissibles et le calcul des 3 € de cashback.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Inscrivez-vous via le lien",
+          "description": "Créez votre compte Widilo avant de commencer vos achats admissibles.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Atteignez 3 € de cashback validé",
+          "description": "Attendez que le cashback soit confirmé avant de compter le bonus.",
+          "astuce": "Effectuez uniquement des achats déjà prévus.",
+          "avertissement": "Le cashback peut être annulé si l’achat est retourné ou non admissible."
+        },
+        {
+          "titre": "Vérifiez le bonus et le retrait",
+          "description": "Contrôlez l’ajout des 5 € et le seuil de retrait.",
+          "astuce": null,
+          "avertissement": null
+        }
+      ],
+      "avertissements": [
+        "La promotion à 15 € annoncée jusqu’au 29 novembre est échue et n’est pas incluse."
+      ],
+      "points_a_confirmer": [],
+      "sources": [
+        {
+          "titre": "Lien de parrainage fourni et conditions validées par l’utilisateur",
+          "url": "https://www.widilo.fr/i/NMSDT0",
+          "type": "Lien utilisateur; validation éditoriale communiquée le 2026-12-02",
+          "date_affichee": "2026-12-02"
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "avance_de_tresorerie_eur": 0,
+      "note_gain_parrain": "3 € par filleul selon les informations fournies; plafond annoncé de 150 €, à vérifier."
+    },
+    {
+      "lien_affiliation": "https://www.ing.be/ami?code=RtDqkdGNz9",
+      "code_parrainage": "",
+      "logo_url": "/logos/ing-belgique.png",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 25,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": 10,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": true,
+      "id": "ing-belgique",
+      "slug": "ing-belgique",
+      "nom": "ING Belgique : prime après cinq opérations",
+      "entreprise": "ING Belgium",
+      "categorie": "banque_neobanque",
+      "payout_badge": "Instantanée",
+      "accroche": "100 € annoncés pour le filleul après cinq opérations d’au moins 5 € dans les deux semaines; plafond annoncé de 10 filleuls.",
+      "description": "Le filleul reçoit 100 € après cinq opérations d’au moins 5 € chacune dans les deux semaines suivant l’ouverture. Le gain net annoncé est de 75 € après prise en compte des 25 € d’opérations requises. Plafond annoncé : 10 filleuls.",
+      "gain_brut_eur": 100,
+      "gain_net_eur": 75,
+      "gain_indicatif": "75 € nets après 25 € d’opérations qualifiantes.",
+      "type_recompense": "versement_sur_compte",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 20,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Être majeur (18 ans et plus)",
+          "Être admissible à l’ouverture d’un compte ING"
+        ],
+        "exclusion": [
+          {
+            "question": "Q8 Banques déjà utilisées",
+            "option": "ING"
+          }
+        ],
+        "autres_conditions": [
+          "Effectuer cinq opérations d’au moins 5 € chacune dans les quatorze jours suivant l’ouverture.",
+          "Plafond annoncé : 10 filleuls."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Vérifiez les conditions et votre éligibilité",
+          "description": "Confirmez que vous pouvez ouvrir un compte et que l’offre est active.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Ouvrez le compte via le lien",
+          "description": "Suivez le parcours officiel ING et vérifiez les modalités avant de valider.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Effectuez cinq opérations admissibles",
+          "description": "Chaque opération doit être d’au moins 5 € et réalisée dans les deux semaines, selon les conditions communiquées.",
+          "astuce": "Privilégie les opérations ou achats déjà prévus.",
+          "avertissement": "Les 25 € correspondent au minimum cumulé indiqué; vérifiez s’il s’agit de dépenses récupérables."
+        },
+        {
+          "titre": "Vérifiez le versement",
+          "description": "Contrôlez le montant et le délai affichés par ING.",
+          "astuce": null,
+          "avertissement": null
+        }
+      ],
+      "avertissements": [
+        "Les opérations peuvent être des dépenses réelles; n’effectuez pas d’achats inutiles pour obtenir une prime."
+      ],
+      "points_a_confirmer": [],
+      "sources": [
+        {
+          "titre": "Lien de parrainage fourni et conditions validées par l’utilisateur",
+          "url": "https://www.ing.be/ami?code=RtDqkdGNz9",
+          "type": "Lien utilisateur; validation éditoriale communiquée le 2026-12-02",
+          "date_affichee": "2026-12-02"
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "https://freecash.com/r/bpbelgique",
+      "code_parrainage": "",
+      "logo_url": "/logos/freecash.jpg",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": false,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": true,
+      "id": "freecash",
+      "slug": "freecash",
+      "nom": "Freecash : bonus de parrainage",
+      "entreprise": "Freecash",
+      "categorie": "enquetes_remuneres",
+      "accroche": "10 € annoncés pour le filleul à l’inscription; conditions de crédit et retrait à confirmer.",
+      "description": "Le filleul reçoit 10 € à l’inscription via le lien Freecash.",
+      "gain_brut_eur": 10,
+      "gain_net_eur": 10,
+      "gain_indicatif": "10 € à l’inscription.",
+      "type_recompense": "versement_sur_compte",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 5,
+      "seuil_retrait_eur": 20,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Être majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q11 Cashback, enquêtes et jeux rémunérés déjà utilisés",
+            "option": "Freecash"
+          }
+        ],
+        "autres_conditions": [
+          "Bonus d’inscription de 10 € selon les conditions communiquées."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Vérifiez l’offre et les conditions",
+          "description": "Confirmez que les 10 € sont crédités à l’inscription et accessibles en Belgique.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Inscrivez-vous via le lien",
+          "description": "Créez votre compte après avoir lu les conditions du programme.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Vérifiez le solde et le retrait",
+          "description": "Contrôlez si le bonus est retirable ou soumis à des tâches et à un seuil.",
+          "astuce": null,
+          "avertissement": null
+        }
+      ],
+      "avertissements": [
+        "Les récompenses dépendent des tâches disponibles, de la qualification et des seuils de retrait; aucun revenu n’est garanti."
+      ],
+      "points_a_confirmer": [],
+      "sources": [
+        {
+          "titre": "Lien de parrainage fourni et conditions validées par l’utilisateur",
+          "url": "https://freecash.com/r/bpbelgique",
+          "type": "Lien utilisateur; validation éditoriale communiquée le 2026-12-02",
+          "date_affichee": "2026-12-02"
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "",
+      "code_parrainage": "",
+      "logo_url": "/logos/hello-bank.png",
+      "statut_publication": "archivee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": "Retirée temporairement du catalogue actif; non retenue dans la sélection actuelle de l’utilisateur.",
+      "derniere_verification_offre": null,
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": false,
+      "id": "hello-bank",
+      "slug": "hello-bank",
+      "nom": "Hello bank! : prime de parrainage de 25 €",
+      "entreprise": "Hello bank!",
+      "categorie": "banque_neobanque",
+      "accroche": "25 € annoncés pour le filleul et le parrain; aucun lien ni condition détaillée fourni.",
+      "description": "Selon les informations fournies, le filleul et le parrain reçoivent chacun 25 €. Aucun lien personnel ni détail d’éligibilité n’a été communiqué.",
+      "gain_brut_eur": 25,
+      "gain_net_eur": null,
+      "gain_indicatif": "25 € annoncés; net et conditions à confirmer.",
+      "type_recompense": "versement_sur_compte",
+      "gain_parrain_eur": 25,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": null,
+      "delai_versement_jours_max": null,
+      "delai_estime_jours_min": null,
+      "delai_estime_jours_max": null,
+      "duree_active_minutes": 20,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique, à confirmer",
+          "Être majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q8 Banques déjà utilisées",
+            "option": "Hello bank!"
+          }
+        ],
+        "autres_conditions": [
+          "Confirmer le lien personnel, les règles nouveau client, l’ouverture et tout dépôt éventuel."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Récupérez un lien valide",
+          "description": "Demandez un lien de parrainage et vérifiez que la campagne est active.",
+          "astuce": null,
+          "avertissement": "Aucun lien personnel n’a été fourni."
+        },
+        {
+          "titre": "Vérifiez les critères",
+          "description": "Confirmez les conditions d’ouverture, le paiement et l’éligibilité belge.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Ouvrez un compte si l’offre vous convient",
+          "description": "Suivez les étapes officielles et conservez une copie des conditions.",
+          "astuce": null,
+          "avertissement": null
+        }
+      ],
+      "avertissements": [
+        "Offre non vérifiée. Ne considère pas la prime comme garantie avant d’avoir consulté les conditions officielles."
+      ],
+      "points_a_confirmer": [
+        "Offre mise de côté à la demande de l’utilisateur; réexaminer avant toute réactivation."
+      ],
+      "sources": [],
+      "fiabilite_donnees": "faible",
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "",
+      "code_parrainage": "eats-kpb9nz",
+      "logo_url": "/logos/uber-eats.png",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": false,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 50,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": true,
+      "id": "uber-eats",
+      "slug": "uber-eats",
+      "nom": "Uber Eats : 16 € en crédits de commande",
+      "entreprise": "Uber Eats",
+      "categorie": "services_applications",
+      "payout_badge": "Instantanée",
+      "accroche": "Jusqu’à 16 € en crédits : deux réductions de 8 € sur les deux premières commandes d’au moins 25 €.",
+      "description": "Le code eats-kpb9nz donne deux crédits de 8 € sur les deux premières commandes d’au moins 25 € chacune. Les crédits sont utilisables sur Uber Eats et ne sont pas retirables en espèces.",
+      "gain_brut_eur": 16,
+      "gain_net_eur": 16,
+      "gain_indicatif": "16 € en crédits de commande sur deux commandes de 25 € minimum.",
+      "type_recompense": "credit_application",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 5,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique, dans une zone couverte par Uber Eats",
+          "Être un nouveau client admissible"
+        ],
+        "exclusion": [
+          {
+            "question": "Q12 Applications de services déjà utilisées",
+            "option": "Uber Eats"
+          }
+        ],
+        "autres_conditions": [
+          "Deux premières commandes d’au moins 25 € chacune."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Vérifiez le code et la validité",
+          "description": "Confirmez que le code eats-kpb9nz fonctionne dans votre zone et que l’offre est active.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Ajoutez le code avant de commander",
+          "description": "Vérifiez que la réduction est visible avant le paiement.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Utilisez les crédits sur deux commandes admissibles",
+          "description": "Les commandes doivent atteindre 25 € minimum chacune, selon les conditions communiquées.",
+          "astuce": "Utilisez les crédits uniquement pour des commandes déjà prévues.",
+          "avertissement": "Les crédits ne sont pas retirables et les frais exclus peuvent s’ajouter."
+        }
+      ],
+      "avertissements": [
+        "Les crédits ne sont pas de l’argent. Ne commandez pas uniquement pour obtenir une réduction."
+      ],
+      "points_a_confirmer": [],
+      "sources": [
+        {
+          "titre": "Code promotionnel fourni par l’utilisateur",
+          "url": "https://www.ubereats.com/",
+          "type": "Code et conditions validés par l’utilisateur",
+          "date_affichee": "2026-12-02"
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "",
+      "code_parrainage": "G7GF-E3KB-G857",
+      "logo_url": "/logos/blox-crypto.svg",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": true,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": 50,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": true,
+      "id": "blox-crypto",
+      "slug": "blox-crypto",
+      "nom": "BLOX : bonus de 10 € après liaison bancaire",
+      "entreprise": "BLOX",
+      "categorie": "crypto",
+      "payout_badge": "Instantanée",
+      "accroche": "10 € annoncés comme immédiatement retirables après liaison bancaire avec un dépôt de 1 € et saisie du code; 50 utilisations annoncées.",
+      "description": "Déposez 1 € pour lier votre compte bancaire, puis utilisez le code G7GF-E3KB-G857 pour recevoir 10 € retirables instantanément. Le code est limité à 50 utilisations. Le gain net indicatif communiqué est de 10 €.",
+      "gain_brut_eur": 10,
+      "gain_net_eur": 10,
+      "gain_indicatif": "10 € nets indicatifs selon les informations communiquées.",
+      "type_recompense": "versement_sur_compte",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 1,
+      "mise_recuperable": "variable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 5,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Être majeur (18 ans et plus)"
+        ],
+        "exclusion": [
+          {
+            "question": "Q10 Plateformes crypto déjà utilisées",
+            "option": "BLOX"
+          }
+        ],
+        "autres_conditions": [
+          "Lier un compte bancaire avec un dépôt de 1 €.",
+          "Utiliser le code G7GF-E3KB-G857; 50 utilisations maximum."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Vérifiez l’application et ses conditions",
+          "description": "Confirmez l’accès en Belgique, les frais, le retrait et le traitement des données bancaires.",
+          "astuce": null,
+          "avertissement": "Ne communiquez jamais vos identifiants bancaires à un tiers."
+        },
+        {
+          "titre": "Liez votre compte si vous acceptez les conditions",
+          "description": "Le dépôt de 1 € et le code sont communiqués par l’utilisateur; vérifiez-les dans l’application officielle.",
+          "astuce": null,
+          "avertissement": "Confirmez si le dépôt est récupérable."
+        },
+        {
+          "titre": "Saisissez le code et vérifiez le retrait",
+          "description": "Utilisez G7GF-E3KB-G857 et vérifiez que les 10 € sont réellement retirables après frais.",
+          "astuce": null,
+          "avertissement": "La limite de 50 utilisations doit être confirmée."
+        }
+      ],
+      "avertissements": [
+        "Produit crypto : risques de perte, frais et vérifications d’identité possibles. Ne poursuivez pas avant d’avoir compris le dépôt et les modalités de retrait."
+      ],
+      "points_a_confirmer": [],
+      "sources": [],
+      "fiabilite_donnees": "moyenne",
+      "avance_de_tresorerie_eur": 1
+    },
+    {
+      "lien_affiliation": "https://fr.igraal.com/parrainage?parrain=fdfbqN3s&utm_medium=raf&utm_source=refer_friend",
+      "code_parrainage": "",
+      "logo_url": "/logos/igraal.png",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": false,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-02",
+      "depenses_requises_eur": 8.33,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": true,
+      "id": "igraal",
+      "slug": "igraal",
+      "nom": "iGraal : bonus de bienvenue",
+      "entreprise": "iGraal",
+      "categorie": "cashback_shopping",
+      "accroche": "5 € annoncés après au moins 8,33 € d’achats admissibles dans les 90 jours.",
+      "description": "Le filleul valide son bonus de 5 € après avoir dépensé au moins 8,33 € dans les 90 jours suivant l’inscription, selon les conditions communiquées.",
+      "gain_brut_eur": 5,
+      "gain_net_eur": 5,
+      "gain_indicatif": "5 € après au moins 8,33 € d’achats admissibles sous 90 jours.",
+      "type_recompense": "versement_sur_compte",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": 5,
+      "seuil_retrait_eur": 18,
+      "difficulte": 2,
+      "score_facilite": 3,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Être majeur (18 ans et plus)",
+          "Être un nouveau membre admissible"
+        ],
+        "exclusion": [
+          {
+            "question": "Q11 Cashback, enquêtes et jeux rémunérés déjà utilisés",
+            "option": "iGraal"
+          }
+        ],
+        "autres_conditions": [
+          "Effectuer au moins 8,33 € d’achats admissibles dans les 90 jours."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Lisez les conditions du parrainage",
+          "description": "Vérifiez les achats admissibles, les exclusions et les délais de validation.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Inscrivez-vous via le lien",
+          "description": "Créez un compte si vous êtes un nouveau client admissible.",
+          "astuce": null,
+          "avertissement": null
+        },
+        {
+          "titre": "Effectuez un achat admissible",
+          "description": "Réalisez au moins 8,33 € d’achats admissibles dans les 90 jours, selon les conditions communiquées.",
+          "astuce": "Achetez uniquement ce dont vous avez besoin.",
+          "avertissement": "Les retours ou achats exclus peuvent annuler le cashback."
+        },
+        {
+          "titre": "Vérifiez le bonus et le retrait",
+          "description": "Contrôlez le crédit de 5 €, le seuil de retrait et les éventuels frais.",
+          "astuce": null,
+          "avertissement": null
+        }
+      ],
+      "avertissements": [
+        "Le bonus dépend d’achats admissibles et de la validation du cashback. N’effectuez pas d’achats inutiles et respectez les règles du programme."
+      ],
+      "points_a_confirmer": [],
+      "sources": [
+        {
+          "titre": "Lien de parrainage fourni et conditions validées par l’utilisateur",
+          "url": "https://fr.igraal.com/parrainage?parrain=fdfbqN3s&utm_medium=raf&utm_source=refer_friend",
+          "type": "Lien utilisateur; validation éditoriale communiquée le 2026-12-02",
+          "date_affichee": "2026-12-02"
+        }
+      ],
+      "fiabilite_donnees": "moyenne",
+      "avance_de_tresorerie_eur": 0
+    },
+    {
+      "lien_affiliation": "https://www.vinted.be/invite/rhita2110/k3vWtm5ipziGt18el4gl0yg871g5nwuz0",
+      "code_parrainage": "",
+      "logo_url": "/logos/vinted.svg",
+      "statut_publication": "publiee",
+      "pays_eligibles": [
+        "BE"
+      ],
+      "age_min": 18,
+      "foyer_exclu": false,
+      "date_debut": null,
+      "date_fin": null,
+      "motif_de_fin": null,
+      "derniere_verification_offre": "2026-12-04",
+      "depenses_requises_eur": 0,
+      "frais_eventuels_eur": 0,
+      "delai_de_blocage_jours": null,
+      "quota_parrain_max": null,
+      "fenetre_parrain": null,
+      "scenarios_offre": [],
+      "fiabilite_enquete": null,
+      "regles_programme_verifiees": false,
+      "id": "vinted",
+      "slug": "vinted",
+      "nom": "Vinted : 15 € après annonces et vente",
+      "entreprise": "Vinted",
+      "categorie": "cashback_shopping",
+      "payout_badge": "Instantanée",
+      "accroche": "15 € annoncés : 5 € après 3 annonces sous 7 jours, puis 10 € après une vente sous 30 jours.",
+      "description": "Publiez 3 articles dans les 7 jours suivant l’inscription via le lien pour obtenir 5 €, puis réalisez une vente dans les 30 jours pour obtenir 10 € supplémentaires. Le crédit est annoncé comme immédiat après la validation de chaque condition. Vérifiez les conditions de l’invitation, notamment la nature du crédit et son éventuelle possibilité de retrait.",
+      "gain_brut_eur": 15,
+      "gain_net_eur": 15,
+      "gain_indicatif": "15 € au total : 5 € après 3 annonces et 10 € après une vente admissible.",
+      "type_recompense": "credit_plateforme",
+      "gain_parrain_eur": null,
+      "mise_de_depart_eur": 0,
+      "mise_recuperable": "non_applicable",
+      "montant_recuperable_eur": null,
+      "delai_versement_jours_min": 0,
+      "delai_versement_jours_max": 0,
+      "delai_estime_jours_min": 0,
+      "delai_estime_jours_max": 0,
+      "duree_active_minutes": null,
+      "difficulte": 3,
+      "score_facilite": 2,
+      "appareils": [
+        "tous"
+      ],
+      "eligibilite": {
+        "inclusion": [
+          "Résider en Belgique",
+          "Respecter les conditions d’admissibilité du lien d’invitation Vinted"
+        ],
+        "exclusion": [],
+        "autres_conditions": [
+          "Publier 3 articles dans les 7 jours.",
+          "Réaliser une vente dans les 30 jours pour obtenir les 10 € supplémentaires."
+        ]
+      },
+      "etapes": [
+        {
+          "titre": "Ouvrez l’invitation Vinted",
+          "description": "Créez ou accédez à votre compte à partir du lien et vérifiez que l’offre est bien activée.",
+          "astuce": null,
+          "avertissement": "Vérifiez les conditions d’admissibilité avant de commencer."
+        },
+        {
+          "titre": "Publiez 3 articles sous 7 jours",
+          "description": "Publiez 3 articles admissibles dans les 7 jours pour obtenir les 5 € annoncés.",
+          "astuce": null,
+          "avertissement": "Les articles doivent respecter les règles de publication Vinted."
+        },
+        {
+          "titre": "Réalisez une vente sous 30 jours",
+          "description": "Une vente admissible dans les 30 jours donne droit aux 10 € supplémentaires annoncés.",
+          "astuce": null,
+          "avertissement": "Une vente dépend de l’intérêt des acheteurs et n’est pas garantie."
+        },
+        {
+          "titre": "Vérifiez le crédit",
+          "description": "Le crédit est annoncé comme immédiat après validation de chaque condition.",
+          "astuce": null,
+          "avertissement": "Confirmez dans les conditions Vinted si le crédit est retirable ou utilisable sur la plateforme."
+        }
+      ],
+      "avertissements": [
+        "Les montants et délais sont communiqués par l’utilisateur et ne sont pas vérifiés indépendamment. La vente n’est pas garantie."
+      ],
+      "points_a_confirmer": [
+        "Confirmer le point de départ du délai de 30 jours.",
+        "Confirmer la nature du crédit et s’il peut être retiré."
+      ],
+      "sources": [
+        {
+          "titre": "Lien d’invitation Vinted fourni par l’utilisateur",
+          "url": "https://www.vinted.be/invite/rhita2110/k3vWtm5ipziGt18el4gl0yg871g5nwuz0",
+          "type": "Lien utilisateur; conditions communiquées par l’utilisateur, non vérifiées indépendamment",
+          "date_affichee": "2026-12-04"
+        }
+      ],
+      "fiabilite_donnees": "faible",
+      "avance_de_tresorerie_eur": 0,
+      "note_delai": "Crédit annoncé immédiatement après la validation de chaque condition."
+    }
+  ],
+  "non_retenues": [
+    {
+      "entreprise": "Mobile Vikings",
+      "categorie": "telecom_energie",
+      "raison": "Le filleul ne reçoit aucune prime en euros. Seul le parrain gagne 15 points Viking (environ 15 €). Le filleul n'a qu'un bonus de données (2 à 4 Go par mois) s'il rejoint un Clan Viking, avec un abonnement d'au moins 10 € par mois.",
+      "source": "https://callmepower.be/fr/telecom/fournisseurs/mobile-vikings/parrainage"
+    },
+    {
+      "entreprise": "Scarlet",
+      "categorie": "telecom_energie",
+      "raison": "Le filleul ne reçoit aucune prime propre au parrainage. Le parrain gagne 10 à 40 € de crédit selon le produit (plafond 120 € par an).",
+      "source": "https://callmepower.be/fr/telecom/fournisseurs/scarlet/parrainage"
+    },
+    {
+      "entreprise": "Proximus",
+      "categorie": "telecom_energie",
+      "raison": "Aucune récompense pour le filleul. Le parrain gagne 1 500 points par produit, échangeables contre des cadeaux, sans valeur en euros publiée.",
+      "source": "https://callmepower.be/fr/telecom/fournisseurs/proximus/parrainage"
+    },
+    {
+      "entreprise": "Orange Belgium",
+      "categorie": "telecom_energie",
+      "raison": "Récompense sous forme de cadeaux (Go de données, bons partenaires) identiques pour le parrain et le filleul, sans valeur en euros : impossible à intégrer dans un gain net. Parcours par SMS.",
+      "source": "https://callmepower.be/fr/telecom/fournisseurs/orange/parrainage"
+    },
+    {
+      "entreprise": "Trade Republic",
+      "categorie": "courtier_investissement",
+      "raison": "Le taux promotionnel de 3 % brut est offert à tous les nouveaux clients belges, avec ou sans parrainage. Le parrain gagne 3 mois à 3 % (4 filleuls maximum). Le filleul n'a pas de prime en euros ; la validation du parrainage exige 100 € de dépôt et 3 investissements dans les 21 jours.",
+      "source": "https://www.test-achats.be/invest/investir/etf/articles/2026/09/trade-republic-belgique-avis-frais-fiscalite-placements"
+    },
+    {
+      "entreprise": "Wise",
+      "categorie": "banque_neobanque",
+      "raison": "Le filleul reçoit un transfert gratuit jusqu'à 500 € dans les 6 mois : économie de frais de quelques euros, éligibilité belge non confirmée. Intéressant côté parrain : 90 € par lot de 3 filleuls ayant chacun envoyé 250 €.",
+      "source": "https://www.vitepromo.com/finance-crypto/code-promo-wise"
+    },
+    {
+      "entreprise": "Prolific",
+      "categorie": "enquetes_remuneres",
+      "raison": "Le parrainage de participants n'est ouvert que ponctuellement, sur critères et sans montant publié. Aucune offre stable à présenter.",
+      "source": "https://participant-help.prolific.com/en/article/129153"
+    }
+  ],
+  "pistes_a_verifier": [
+    "Cashback et shopping : iGraal, Shopmium (les pages de parrainage consultées n'ont pas permis de confirmer les montants ni les conditions pour la Belgique).",
+    "Banques belges : Hello bank, ING Belgique, Belfius, Argenta, Beobank (offres non vérifiées dans cette session).",
+    "Énergie : Engie Electrabel, Luminus, Mega, Eneco (les résultats trouvés concernaient surtout la France).",
+    "Livraison et mobilité : Uber Eats, Deliveroo, Bolt (non vérifiés).",
+    "Play-to-earn : aucune plateforme n'a été retenue faute de preuve de retrait testé ; à tester vous-même avant toute publication."
+  ],
+  "ajouts_questionnaire": [
+    "Q8 : ajouter l'option « J'ai été client Keytrade Bank au cours des 4 dernières années ».",
+    "Q18 (nouvelle) : Opérateurs mobiles actuels ou passés (Proximus, Orange, Telenet, Scarlet, Mobile Vikings, yoin, autre) : exclusions télécom.",
+    "Q19 (nouvelle) : Fournisseurs d'énergie actuels (Engie Electrabel, Luminus, TotalEnergies, Mega, Eneco, autre) : exclusions énergie.",
+    "Q19b (nouvelle) : « Avez-vous un compteur à budget ? » (oui / non) : exclusion TotalEnergies.",
+    "Q20 (nouvelle) : « Êtes-vous propriétaire ou locataire du contrat d'énergie ? » : filtre des offres d'énergie."
+  ],
+  "ajouts_modele_de_donnees": [
+    "quota_parrain_max et quota_utilise : suivre les plafonds de parrainage des offres concernées et masquer automatiquement la campagne quand le quota est atteint.",
+    "fenetre_parrain : le code Keytrade n'est valable que 2 mois par an. Utiliser date_debut / date_fin pour ces fenêtres.",
+    "depenses_requises_eur : somme que le filleul doit dépenser (N26 : 120 €), distincte de la mise de départ.",
+    "mise_recuperable : ajouter la valeur « variable » (crypto) et « non_applicable ».",
+    "gain_filleul (ce que l'utilisateur gagne) distinct de gain_parrain (ce que vous gagnez) : le gain parrain sert uniquement au tableau de bord administrateur.",
+    "scenarios_offre : plusieurs versions d'une même offre (Coinbase).",
+    "fiabilite_donnees (bonne, moyenne, faible) : niveau de preuve des chiffres ; une campagne « faible » ne se publie pas sans vérification.",
+    "devise_source : certains montants sont en dollars (Superpay.me, Coinbase standard)."
+  ]
+}

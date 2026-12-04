@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# primz.store
 
-## Getting Started
+Plateforme MVP de campagnes de parrainage et d'affiliation pour la Belgique, extensible à la France.
 
-First, run the development server:
+## Stack
+
+- Next.js App Router, React, TypeScript et Tailwind CSS
+- Firebase Authentication pour l'identité
+- Firebase Admin pour les sessions et les custom claims
+- Supabase PostgreSQL pour toutes les données applicatives
+- Zod pour la validation
+- Vitest pour les fonctions métier
+
+## Installation
 
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Renseignez les variables Firebase et Supabase décrites dans `.env.example`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Supabase
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Créez un projet Supabase.
+2. Exécutez les migrations `supabase/migrations/001_initial.sql` à `supabase/migrations/007_questionnaire_short_flow.sql`, dans l'ordre numérique.
+3. Définissez `SUPABASE_URL` et `SUPABASE_SERVICE_ROLE_KEY` uniquement dans l'environnement serveur.
+4. Toutes les tables ont RLS activé; aucune policy publique n'est créée. Les réponses sont enregistrées par une fonction appelée uniquement côté serveur.
+   Pour une base déjà initialisée, appliquez chaque migration qui lui manque avant de synchroniser les questions. La migration 007 ajoute la confirmation de majorité utilisée par le parcours actuel.
+5. Après les migrations, exécutez `npm run seed:questionnaire` afin que les questions et options en base correspondent au code.
 
-## Learn More
+## Firebase
 
-To learn more about Next.js, take a look at the following resources:
+1. Créez un projet Firebase Authentication.
+2. Activez les connexions par email/mot de passe.
+3. Activez la vérification d'email.
+4. Créez un compte de service et renseignez ses informations Firebase Admin.
+5. Ne placez jamais la clé privée côté navigateur.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Initialisation des données
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run seed
+```
 
-## Deploy on Vercel
+Le seed importe les campagnes du catalogue et le questionnaire. Toutes les campagnes restent en brouillon dans cette initialisation jusqu'à validation éditoriale.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Pour synchroniser une seule campagne déjà publiée dans le catalogue sans modifier les autres, utilisez `npm run seed:campaign -- <slug>`, par exemple `npm run seed:campaign -- vinted`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Pour synchroniser uniquement les questions et leurs options après une mise à jour du questionnaire, utilisez `npm run seed:questionnaire`. Cette commande ne modifie pas les campagnes.
+
+## Premier administrateur
+
+```bash
+npm run make-admin -- adresse@exemple.com
+```
+
+L'adresse doit être vérifiée dans Firebase. Le script pose le claim `admin`, met à jour le profil Supabase et révoque les jetons existants.
+
+## Validation
+
+```bash
+npm test
+npm run lint
+npm run build
+```
+
+## Déploiement Vercel
+
+Ajoutez toutes les variables de `.env.example` aux variables Vercel. Configurez Supabase comme base distante et restez avec un seul compte administrateur au lancement.
